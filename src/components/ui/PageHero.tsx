@@ -6,7 +6,7 @@ export function PageHero({
   eyebrow,
   title,
   subtitle,
-  image = "/images/hotel/reception-view.jpg",
+  image = "/images/ambassador-hostel/exterior-building.jpg",
   ctaHref,
   ctaLabel
 }: {
@@ -22,7 +22,7 @@ export function PageHero({
       <div className="absolute inset-0 opacity-45">
         <HotelImage src={image} alt={title} priority sizes="100vw" />
       </div>
-      <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-primary/50" />
+      <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/85 to-secondary/45" />
       <Container className="relative">
         <span className="text-sm font-bold uppercase tracking-[0.16em] text-accent">{eyebrow}</span>
         <h1 className="mt-4 max-w-4xl text-4xl font-bold tracking-normal sm:text-5xl">{title}</h1>

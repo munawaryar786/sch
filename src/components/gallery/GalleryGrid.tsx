@@ -6,7 +6,7 @@ import { galleryItems } from "@/data/gallery";
 import { HotelImage } from "@/components/ui/HotelImage";
 import { cn } from "@/lib/utils";
 
-const categories = ["All", "Exterior", "Reception", "Rooms", "Bathroom", "Corridors"];
+const categories = ["All", "Logo / Branding", "Exterior", "Rooms", "Lounge", "Bathroom", "Dining", "Facilities"];
 
 export function GalleryGrid() {
   const [active, setActive] = useState("All");
@@ -24,7 +24,7 @@ export function GalleryGrid() {
 
   return (
     <>
-      <div className="mb-8 flex flex-wrap justify-center gap-2">
+      <div className="mb-8 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Gallery categories">
         {categories.map((category) => (
           <button
             key={category}

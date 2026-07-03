@@ -18,7 +18,7 @@ export function ContactForm() {
       return;
     }
 
-    setMessage("Thank you! Your message has been received. Reception will contact you soon.");
+    setMessage("Thank you! Your inquiry has been received. Ambassador Hostel team will contact you soon.");
     event.currentTarget.reset();
   }
 
@@ -26,11 +26,11 @@ export function ContactForm() {
     <form onSubmit={submit} className="rounded-lg border border-slate-200 bg-white p-6 shadow-soft">
       <div className="grid gap-4 md:grid-cols-2">
         <label className="grid gap-2 text-sm font-semibold text-secondary">
-          Full name
+          Full Name
           <input name="name" className="focus-ring h-12 rounded-md border border-slate-300 px-3" />
         </label>
         <label className="grid gap-2 text-sm font-semibold text-secondary">
-          Phone number
+          Phone Number
           <input name="phone" type="tel" className="focus-ring h-12 rounded-md border border-slate-300 px-3" />
         </label>
         <label className="grid gap-2 text-sm font-semibold text-secondary md:col-span-2">

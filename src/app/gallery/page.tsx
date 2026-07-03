@@ -7,8 +7,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata(
-  "Gallery",
-  "View exterior, reception, room, bathroom, and corridor images for Al Madina Tul Munawara Hotel Lahore."
+  "Gallery | Ambassador Hostel",
+  "View Ambassador Hostel logo, exterior, rooms, lounge, bathroom, dining, and facility images."
 );
 
 export default function GalleryPage() {
@@ -16,13 +16,13 @@ export default function GalleryPage() {
     <>
       <PageHero
         eyebrow="Gallery"
-        title="Property Gallery"
-        subtitle="Browse hotel exterior, reception, rooms, bathroom, and corridor images. Placeholder visuals are replaceable from public/images/hotel."
-        image="/images/hotel/exterior-building.jpg"
+        title="Ambassador Hostel Gallery"
+        subtitle="Browse Ambassador Hostel branding, exterior, accommodation, lounge, dining, bathroom, and facility visuals."
+        image="/images/ambassador-hostel/exterior-building.jpg"
       />
       <AnimatedSection className="bg-light">
         <Container>
-          <SectionHeading title="View Hotel Images" subtitle="Filter by category and open images in a keyboard-accessible lightbox." />
+          <SectionHeading title="View Hostel Images" subtitle="Filter by category and open images in a keyboard-accessible lightbox." />
           <GalleryGrid />
         </Container>
       </AnimatedSection>

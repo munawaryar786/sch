@@ -5,12 +5,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: "#0F172A",
-        secondary: "#1E293B",
-        accent: "#C89B3C",
-        cream: "#F8F3E7",
+        primary: "#111111",
+        secondary: "#123C69",
+        accent: "#FACC15",
+        cream: "#E6F7FA",
         light: "#F8FAFC",
-        muted: "#64748B"
+        muted: "#64748B",
+        teal: "#0F7C8A"
       },
       boxShadow: {
         soft: "0 16px 50px rgba(15, 23, 42, 0.10)",

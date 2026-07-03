@@ -9,9 +9,9 @@ export function GalleryPreview() {
   return (
     <AnimatedSection className="bg-light">
       <Container>
-        <SectionHeading eyebrow="Gallery" title="A Look Around the Property" subtitle="Selected exterior, reception, corridor, room, and bathroom visuals." />
+        <SectionHeading eyebrow="Gallery" title="A Look Around Ambassador Hostel" subtitle="Selected exterior, rooms, lounge, dining, bathroom, and facility visuals from Ambassador Hostel." />
         <div className="grid auto-rows-[220px] gap-4 md:grid-cols-3">
-          {galleryItems.slice(0, 6).map((item, index) => (
+          {galleryItems.slice(3, 9).map((item, index) => (
             <div key={item.title} className={index === 0 ? "group relative overflow-hidden rounded-lg md:row-span-2" : "group relative overflow-hidden rounded-lg"}>
               <HotelImage src={item.src} alt={item.alt} />
               <div className="absolute inset-0 bg-primary/0 transition group-hover:bg-primary/35" />

@@ -7,9 +7,9 @@ import { GalleryPreview } from "@/components/home/GalleryPreview";
 import { HeroSection } from "@/components/home/HeroSection";
 import { HighlightsStrip } from "@/components/home/HighlightsStrip";
 import { LocationPreview } from "@/components/home/LocationPreview";
-import { PoliciesPreview } from "@/components/home/PoliciesPreview";
+import { MessDiningSection } from "@/components/home/MessDiningSection";
 import { QuickBooking } from "@/components/home/QuickBooking";
-import { Testimonials } from "@/components/home/Testimonials";
+import { ROWaterSection } from "@/components/home/ROWaterSection";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 
 export default function HomePage() {
@@ -20,12 +20,12 @@ export default function HomePage() {
       <HighlightsStrip />
       <AboutPreview />
       <FeaturedRooms />
-      <FacilitiesPreview />
       <WhyChooseUs />
-      <Testimonials />
+      <FacilitiesPreview />
+      <MessDiningSection />
+      <ROWaterSection />
       <GalleryPreview />
       <LocationPreview />
-      <PoliciesPreview />
       <FAQPreview />
       <FinalCTA />
     </>

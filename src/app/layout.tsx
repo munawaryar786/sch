@@ -3,18 +3,18 @@ import "./globals.css";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MobileBottomCTA } from "@/components/layout/MobileBottomCTA";
-import { hotelJsonLd, pageMetadata } from "@/lib/seo";
+import { hostelJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata(
-  "Al Madina Tul Munawara Hotel Lahore",
-  "Al Madina Tul Munawara Hotel Lahore is a budget, family, and business hotel on Data Darbar Bazar, Gunj Bakhsh Rd near Lahore Railway Station."
+  "Ambassador Hostel | Comfortable Hostel in Lahore",
+  "Ambassador Hostel offers comfortable hostel rooms, student accommodation, quality mess, RO mineral water support, hot water in winters, and room inquiry support in Lahore."
 );
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hotelJsonLd()) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hostelJsonLd()) }} />
         <Header />
         <main>{children}</main>
         <Footer />

@@ -1,12 +1,12 @@
 export const faqs = [
-  { category: "Booking", question: "How can I book a room?", answer: "You can send a booking inquiry through the website form, call reception, or use the WhatsApp booking button. Final rates and availability should be confirmed by reception." },
-  { category: "Parking", question: "Is parking available?", answer: "Parking support may be available subject to space and availability. Please confirm with reception before arrival." },
-  { category: "Family stay", question: "Is the hotel suitable for families?", answer: "Yes, the hotel offers room options suitable for families, groups, and short-stay guests." },
-  { category: "Facilities", question: "Are rooms air-conditioned?", answer: "Rooms include air conditioning for a more comfortable stay in Lahore weather." },
-  { category: "Facilities", question: "Is Wi-Fi available?", answer: "Free Wi-Fi access is available for guests during their stay." },
-  { category: "Policies", question: "What are check-in and check-out times?", answer: "Standard check-in is 12:00 PM and check-out is 12:00 PM. Please confirm special timing needs with reception." },
-  { category: "Location", question: "How close is the hotel to Lahore Railway Station?", answer: "The hotel is located on Data Darbar Bazar, Gunj Bakhsh Rd near Lahore Railway Station, making it practical for railway travelers." },
-  { category: "Rooms", question: "Do rooms have private bathrooms?", answer: "Rooms include attached bathroom facilities for privacy and convenience." },
-  { category: "Policies", question: "Are pets allowed?", answer: "Pets are not allowed." },
-  { category: "Policies", question: "Is breakfast included?", answer: "Breakfast details should be confirmed with reception before booking." }
+  { category: "About", question: "What is Ambassador Hostel?", answer: "Ambassador Hostel is a hostel and student accommodation option focused on comfortable rooms, peaceful living, essential facilities, and direct booking support." },
+  { category: "Booking", question: "How can I book a room?", answer: "You can send the website inquiry form, call Ambassador Hostel, or use the WhatsApp inquiry button. The team will confirm room availability before booking." },
+  { category: "Facilities", question: "Is RO mineral water available?", answer: "RO mineral water support is available. Facility availability can be confirmed before booking." },
+  { category: "Facilities", question: "Is hot water available in winters?", answer: "Hot water support is available during the winter season for guest convenience. Please confirm availability before booking." },
+  { category: "Mess", question: "Is mess facility available?", answer: "A quality mess facility is available for daily food convenience. Mess details can be confirmed before booking." },
+  { category: "Rooms", question: "Are rooms comfortable?", answer: "Ambassador Hostel offers comfortable room options designed for practical and peaceful hostel living." },
+  { category: "Contact", question: "Can I contact through WhatsApp?", answer: "Yes. You can contact Ambassador Hostel through WhatsApp at 0345-6364081 for room availability and booking inquiries." },
+  { category: "Location", question: "Where is Ambassador Hostel located?", answer: "The address placeholder is currently:  Johar Town, Lahore, Pakistan. It should be replaced when the final address is provided." },
+  { category: "Visit", question: "Can I visit before booking?", answer: "You can call or WhatsApp Ambassador Hostel to discuss visiting before booking and confirming room availability." },
+  { category: "Availability", question: "How can I confirm room availability?", answer: "Use the inquiry form, Call Now button, or WhatsApp Inquiry button. Ambassador Hostel team will contact you soon." }
 ];

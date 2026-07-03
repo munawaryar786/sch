@@ -1,4 +1,4 @@
-import { amenities } from "@/data/amenities";
+import { facilities } from "@/data/facilities";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
@@ -11,13 +11,13 @@ export function FacilitiesPreview() {
       <Container>
         <SectionHeading
           eyebrow="Facilities"
-          title="Essential Comforts for a Convenient Stay"
-          subtitle="Useful facilities for budget-conscious guests, families, and business travelers."
+          title="Essential Hostel Facilities"
+          subtitle="Useful facilities for comfortable rooms, student accommodation, daily food convenience, clean water support, and peaceful hostel living."
         />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {amenities.map((item) => (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {facilities.map((item) => (
             <article key={item.title} className="group rounded-lg border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-accent/70 hover:shadow-soft">
-              <Icon name={item.icon} className="h-6 w-6 text-accent transition group-hover:-translate-y-1" />
+              <Icon name={item.icon} className="h-6 w-6 text-secondary transition group-hover:-translate-y-1 group-hover:text-accent" />
               <h3 className="mt-4 font-bold text-primary">{item.title}</h3>
               <p className="mt-2 text-sm leading-6 text-muted">{item.description}</p>
             </article>

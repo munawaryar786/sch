@@ -9,11 +9,11 @@ export function FeaturedRooms() {
     <AnimatedSection className="bg-light">
       <Container>
         <SectionHeading
-          eyebrow="Rooms"
-          title="Room Options for Short and Family Stays"
-          subtitle="Choose from practical double, triple, family, and multi-bed room options. Rates and availability are confirmed by reception."
+          eyebrow="Accommodation"
+          title="Comfortable Hostel Room Options"
+          subtitle="Choose from practical hostel accommodation options. No fake prices are shown; room availability is confirmed directly by Ambassador Hostel."
         />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {rooms.map((room) => (
             <RoomCard key={room.id} room={room} />
           ))}

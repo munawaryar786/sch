@@ -6,11 +6,11 @@ import { RoomCard } from "@/components/rooms/RoomCard";
 import { cn } from "@/lib/utils";
 
 const filters = [
-  { label: "All Rooms", value: "all" },
-  { label: "Double Rooms", value: "double" },
-  { label: "Triple Rooms", value: "triple" },
-  { label: "Family Rooms", value: "family" },
-  { label: "Multi-Bed Rooms", value: "multi" }
+  { label: "All", value: "all" },
+  { label: "Standard", value: "standard" },
+  { label: "Shared", value: "shared" },
+  { label: "Comfortable", value: "comfortable" },
+  { label: "Guest", value: "guest" }
 ];
 
 export function RoomFilters() {
@@ -19,7 +19,7 @@ export function RoomFilters() {
 
   return (
     <>
-      <div className="mb-8 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Room filters">
+      <div className="mb-8 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Accommodation filters">
         {filters.map((filter) => (
           <button
             key={filter.value}
@@ -34,7 +34,7 @@ export function RoomFilters() {
           </button>
         ))}
       </div>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
         {filtered.map((room) => (
           <RoomCard key={room.id} room={room} />
         ))}

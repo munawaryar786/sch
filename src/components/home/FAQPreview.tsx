@@ -8,7 +8,7 @@ export function FAQPreview() {
   return (
     <AnimatedSection className="bg-white">
       <Container>
-        <SectionHeading eyebrow="FAQ" title="Common Questions Before Booking" />
+        <SectionHeading eyebrow="FAQ" title="Common Questions Before Room Inquiry" />
         <div className="mx-auto grid max-w-4xl gap-4">
           {faqs.slice(0, 6).map((item) => (
             <details key={item.question} className="rounded-lg border border-slate-200 bg-white p-5">

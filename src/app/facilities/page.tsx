@@ -6,29 +6,29 @@ import { HotelImage } from "@/components/ui/HotelImage";
 import { Icon } from "@/components/ui/Icon";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { amenities } from "@/data/amenities";
+import { facilities } from "@/data/facilities";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata(
-  "Facilities",
-  "Facilities at Al Madina Tul Munawara Hotel Lahore include Wi-Fi, air-conditioned rooms, private bathrooms, front desk support, and family rooms."
+  "Facilities | Ambassador Hostel",
+  "Facilities at Ambassador Hostel include comfortable rooms, RO mineral water support, hot water in winters, quality mess, lounge and TV sitting area, and clean bathroom facilities."
 );
 
 const sections = [
   {
-    title: "Room Comfort",
-    image: "/images/hotel/room-amenities-tv.jpg",
-    text: "Air conditioning, flat-screen TV, Wi-Fi, and practical room layouts support short stays, family visits, and business travel."
+    title: "Comfortable Hostel Rooms",
+    image: "/images/ambassador-hostel/hostel-room-03.jpg",
+    text: "Comfortable room options are designed for practical and peaceful hostel living. Room preference and availability can be confirmed before booking."
   },
   {
-    title: "Bathroom Facilities",
-    image: "/images/hotel/bathroom.jpg",
-    text: "Rooms include attached bathroom facilities for privacy and convenience. Exact room layouts should be confirmed before booking."
+    title: "Lounge / TV Sitting Area",
+    image: "/images/ambassador-hostel/lounge-tv-area-02.jpg",
+    text: "Shared sitting areas with TV provide a simple place to relax. Facility availability can be confirmed before booking."
   },
   {
-    title: "Shared Services",
-    image: "/images/hotel/hotel-corridor.jpg",
-    text: "Reception can assist with guest inquiries, luggage support, laundry assistance availability, and local arrival guidance."
+    title: "Bathroom and Daily Convenience",
+    image: "/images/ambassador-hostel/bathroom-02.jpg",
+    text: "Bathroom facilities are available for daily comfort and convenience, with hot water support available during winter season."
   }
 ];
 
@@ -37,17 +37,17 @@ export default function FacilitiesPage() {
     <>
       <PageHero
         eyebrow="Facilities"
-        title="Essential Hotel Facilities for a Practical Stay"
-        subtitle="Al Madina Tul Munawara Hotel focuses on useful guest comforts, central access, and simple support for families and travelers."
-        image="/images/hotel/hotel-corridor.jpg"
+        title="Hostel Facilities for Comfortable Living"
+        subtitle="Ambassador Hostel focuses on practical guest comfort: RO mineral water support, hot water in winters, quality mess, lounge space, clean bathrooms, and direct room inquiry support."
+        image="/images/ambassador-hostel/ro-water-plant-poster.jpg"
       />
       <AnimatedSection className="bg-light">
         <Container>
-          <SectionHeading title="Facilities at a Glance" subtitle="Confirm exact room availability, breakfast, parking, and lift access before arrival." />
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {amenities.map((item) => (
+          <SectionHeading title="Facilities at a Glance" subtitle="Only confirmed or image-supported facilities are presented. Facility availability can be confirmed before booking." />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {facilities.map((item) => (
               <article key={item.title} className="rounded-lg border border-slate-200 bg-white p-5 transition hover:-translate-y-1 hover:border-accent/70 hover:shadow-soft">
-                <Icon name={item.icon} className="h-6 w-6 text-accent" />
+                <Icon name={item.icon} className="h-6 w-6 text-secondary" />
                 <h2 className="mt-4 font-bold text-primary">{item.title}</h2>
                 <p className="mt-2 text-sm leading-6 text-muted">{item.description}</p>
               </article>
@@ -73,12 +73,12 @@ export default function FacilitiesPage() {
       <section className="bg-cream py-14">
         <Container className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <h2 className="text-2xl font-bold text-primary">Parking and Guest Notes</h2>
+            <h2 className="text-2xl font-bold text-primary">Confirm Facilities Before Booking</h2>
             <p className="mt-2 max-w-3xl leading-7 text-muted">
-              Parking support is available subject to space and availability. Guests should confirm parking, rates, room availability, breakfast, and lift access before arrival.
+              Room availability, mess details, hot water support, and other facility details can be confirmed through call, WhatsApp, or the demo inquiry form.
             </p>
           </div>
-          <ButtonLink href="/booking">Send Booking Inquiry</ButtonLink>
+          <ButtonLink href="/booking">Submit Inquiry</ButtonLink>
         </Container>
       </section>
     </>

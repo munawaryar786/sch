@@ -7,22 +7,22 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata(
-  "Rooms",
-  "Explore double, triple, family, and multi-bed room options at Al Madina Tul Munawara Hotel Lahore."
+  "Rooms & Accommodation | Ambassador Hostel",
+  "Explore hostel room and accommodation options at Ambassador Hostel, including standard hostel rooms, shared rooms, comfortable rooms, and guest rooms."
 );
 
 export default function RoomsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Rooms"
-        title="Room Options for Families, Groups, and Short Stays"
-        subtitle="Browse practical room categories and send an inquiry for current rates and availability."
-        image="/images/hotel/family-room-blue.jpg"
+        eyebrow="Accommodation"
+        title="Available Room Options at Ambassador Hostel"
+        subtitle="Browse comfortable hostel room options and send an inquiry for current room availability. Prices are not shown as fake rates; Ambassador Hostel confirms availability directly."
+        image="/images/ambassador-hostel/hostel-room-01.jpg"
       />
       <AnimatedSection className="bg-light">
         <Container>
-          <SectionHeading title="Choose a Room Type" subtitle="All rates are inquiry-only. Contact reception for the best current rate." />
+          <SectionHeading title="Choose a Room Preference" subtitle="All options are inquiry-only. Contact Ambassador Hostel for room availability and facility confirmation." />
           <RoomFilters />
         </Container>
       </AnimatedSection>

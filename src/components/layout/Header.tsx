@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useScroll } from "framer-motion";
 import { useState } from "react";
@@ -7,7 +8,7 @@ import { navItems, site } from "@/data/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
-import { cn } from "@/lib/utils";
+import { cn, phoneHref } from "@/lib/utils";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -21,22 +22,27 @@ export function Header() {
             <Icon name="MapPin" className="h-4 w-4 text-accent" />
             {site.address}
           </span>
-          <span className="hidden items-center gap-2 sm:flex">
-            <Icon name="Clock" className="h-4 w-4 text-accent" />
-            24/7 front desk support
-          </span>
+          <a href={phoneHref(site.phone)} className="hidden items-center gap-2 transition hover:text-accent sm:flex">
+            <Icon name="Phone" className="h-4 w-4 text-accent" />
+            {site.phone}
+          </a>
         </Container>
       </div>
       <motion.div
         style={{
-          backgroundColor: scrollYProgress.get() > 0 ? "rgba(255,255,255,0.94)" : "rgba(255,255,255,0.86)"
+          backgroundColor: scrollYProgress.get() > 0 ? "rgba(255,255,255,0.96)" : "rgba(255,255,255,0.9)"
         }}
         className="border-b border-slate-200/80 bg-white/90 backdrop-blur"
       >
         <Container className="flex h-20 items-center justify-between gap-4">
-          <Link href="/" className="focus-ring rounded-md" aria-label="Al Madina Tul Munawara Hotel home">
-            <span className="block text-lg font-bold text-primary">Al Madina Tul Munawara Hotel</span>
-            <span className="block text-xs font-medium text-muted">Data Darbar Bazar, Lahore</span>
+          <Link href="/" className="focus-ring flex items-center gap-3 rounded-md" aria-label="Ambassador Hostel home">
+            <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-white">
+              <Image src={site.logo} alt="Ambassador Hostel logo" fill className="object-cover" sizes="48px" />
+            </span>
+            <span>
+              <span className="block text-lg font-bold text-primary">{site.name}</span>
+              <span className="block text-xs font-medium text-muted">{site.tagline}</span>
+            </span>
           </Link>
           <nav className="hidden items-center gap-5 lg:flex" aria-label="Main navigation">
             {navItems.map((item) => (
@@ -70,6 +76,15 @@ export function Header() {
             className="border-b border-slate-200 bg-white shadow-soft lg:hidden"
           >
             <Container className="grid gap-2 py-4">
+              <div className="mb-2 flex items-center gap-3 rounded-md bg-light p-3">
+                <span className="relative h-12 w-12 overflow-hidden rounded-full border border-slate-200 bg-white">
+                  <Image src={site.logo} alt="Ambassador Hostel logo" fill className="object-cover" sizes="48px" />
+                </span>
+                <div>
+                  <p className="font-bold text-primary">{site.name}</p>
+                  <p className="text-sm text-muted">{site.businessType}</p>
+                </div>
+              </div>
               {navItems.map((item) => (
                 <Link
                   key={item.href}

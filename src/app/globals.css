@@ -17,7 +17,7 @@ html {
 body {
   margin: 0;
   background: #ffffff;
-  color: #0f172a;
+  color: #111827;
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -34,7 +34,7 @@ textarea {
 }
 
 ::selection {
-  background: rgba(200, 155, 60, 0.26);
+  background: rgba(250, 204, 21, 0.35);
 }
 
 .focus-ring {
@@ -46,7 +46,7 @@ textarea {
 }
 
 .nav-link::after {
-  background: #c89b3c;
+  background: #facc15;
   bottom: -6px;
   content: "";
   height: 2px;

@@ -8,8 +8,8 @@ export function buttonClasses(variant: Variant = "primary", className?: string) 
   const base =
     "focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition duration-200 hover:-translate-y-0.5 active:translate-y-0";
   const variants: Record<Variant, string> = {
-    primary: "bg-accent text-primary shadow-lg shadow-accent/20 hover:bg-[#b88b2d] hover:shadow-xl",
-    secondary: "bg-primary text-white shadow-lg shadow-primary/15 hover:bg-secondary hover:shadow-xl",
+    primary: "bg-accent text-primary shadow-lg shadow-accent/20 hover:bg-[#eab308] hover:shadow-xl",
+    secondary: "bg-secondary text-white shadow-lg shadow-secondary/15 hover:bg-teal hover:shadow-xl",
     outline: "border border-slate-300 bg-white text-primary hover:border-accent hover:shadow-md",
     light: "bg-white text-primary shadow-lg shadow-black/10 hover:shadow-xl"
   };

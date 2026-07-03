@@ -8,57 +8,14 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cn } from "@/lib/utils";
 
 const items = [
-  {
-    icon: "MapPin",
-    title: "Central Lahore Location",
-    description:
-      "Located on Data Darbar Bazar, Gunj Bakhsh Rd near Lahore Railway Station, making it convenient for travelers, families, and business guests."
-  },
-  {
-    icon: "CheckCircle2",
-    title: "Budget-Friendly Stay",
-    description: "Comfortable accommodation with essential facilities at affordable rates for short and long stays."
-  },
-  {
-    icon: "Users",
-    title: "Family Rooms Available",
-    description: "Suitable room options for families, groups, and guests who need spacious accommodation."
-  },
-  {
-    icon: "Headphones",
-    title: "24/7 Front Desk Support",
-    description: "Reception support available day and night for check-in assistance and guest inquiries."
-  },
-  {
-    icon: "Snowflake",
-    title: "Air-Conditioned Rooms",
-    description: "Rooms include air conditioning for a comfortable stay in Lahore weather."
-  },
-  {
-    icon: "Wifi",
-    title: "Free Wi-Fi Access",
-    description: "Guests can stay connected with free Wi-Fi during their stay."
-  },
-  {
-    icon: "Bath",
-    title: "Private Bathrooms",
-    description: "Rooms include attached bathroom facilities for privacy and convenience."
-  },
-  {
-    icon: "Utensils",
-    title: "Easy Access to Markets & Food",
-    description: "Close to local food spots, markets, transport points, and central Lahore landmarks."
-  },
-  {
-    icon: "Car",
-    title: "Parking Support",
-    description: "Parking support is available subject to space and availability. Guests should confirm before arrival."
-  },
-  {
-    icon: "CalendarCheck",
-    title: "Quick Booking Inquiry",
-    description: "Guests can inquire through the website form, call button, or WhatsApp booking button."
-  }
+  { icon: "BedDouble", title: "Comfortable Rooms", description: "Comfortable room options designed for practical and peaceful hostel living." },
+  { icon: "Droplets", title: "RO Mineral Water Plant", description: "RO mineral water support is available for clean drinking water." },
+  { icon: "Bath", title: "Hot Water in Winters", description: "Hot water support is available during winter season for guest convenience." },
+  { icon: "Utensils", title: "Quality Mess", description: "High-quality mess facility for daily food convenience." },
+  { icon: "ShieldCheck", title: "Peaceful Environment", description: "A calm and organized environment suitable for students and guests." },
+  { icon: "Tv", title: "Lounge / Sitting Area", description: "Comfortable sitting area with TV and shared space for relaxation." },
+  { icon: "Bath", title: "Clean Bathrooms", description: "Bathroom facilities are available for daily comfort and convenience." },
+  { icon: "MessageCircle", title: "Direct Booking Support", description: "Guests can contact directly through call or WhatsApp for room availability." }
 ];
 
 export function WhyChooseUs({ className }: { className?: string }) {
@@ -69,10 +26,10 @@ export function WhyChooseUs({ className }: { className?: string }) {
       <Container>
         <SectionHeading
           eyebrow="Why Choose Us"
-          title="Why Choose Al Madina Tul Munawara Hotel?"
-          subtitle="A practical, affordable, and centrally located stay option for families, business travelers, and short-stay guests in Lahore."
+          title="Why Choose Ambassador Hostel?"
+          subtitle="Comfortable, parent-friendly, student-friendly accommodation with practical facilities and direct inquiry support."
         />
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {items.map((item, index) => (
             <motion.article
               key={item.title}
@@ -82,7 +39,7 @@ export function WhyChooseUs({ className }: { className?: string }) {
               transition={{ duration: 0.45, delay: Math.min(index * 0.04, 0.28), ease: "easeOut" }}
               className="group rounded-lg border border-slate-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-accent/70 hover:shadow-lift"
             >
-              <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-md bg-cream text-accent transition duration-200 group-hover:-translate-y-1 group-hover:bg-accent group-hover:text-primary">
+              <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-md bg-cream text-secondary transition duration-200 group-hover:-translate-y-1 group-hover:bg-accent group-hover:text-primary">
                 <Icon name={item.icon} className="h-6 w-6" />
               </div>
               <h3 className="text-lg font-bold text-primary">{item.title}</h3>
@@ -91,9 +48,9 @@ export function WhyChooseUs({ className }: { className?: string }) {
           ))}
         </div>
         <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-          <ButtonLink href="/booking">Book Your Stay</ButtonLink>
+          <ButtonLink href="/booking">Book Your Room</ButtonLink>
           <ButtonLink href="/contact" variant="outline">
-            Contact Reception
+            Contact Hostel
           </ButtonLink>
         </div>
       </Container>

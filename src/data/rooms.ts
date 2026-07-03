@@ -1,7 +1,7 @@
 export type Room = {
   id: string;
   slug: string;
-  category: "double" | "triple" | "family" | "multi";
+  category: "standard" | "shared" | "comfortable" | "guest";
   title: string;
   subtitle: string;
   description: string;
@@ -18,93 +18,71 @@ export type Room = {
 
 export const rooms: Room[] = [
   {
-    id: "standard-double",
-    slug: "standard-double-room",
-    category: "double",
-    title: "Standard Double Room",
-    subtitle: "Simple comfort for one or two guests",
-    description:
-      "A practical air-conditioned room for short stays, business travel, and railway station visitors who need central access in Lahore.",
-    image: "/images/hotel/double-bed-room-wood.jpg",
-    gallery: ["/images/hotel/double-bed-room-wood.jpg", "/images/hotel/room-amenities-tv.jpg"],
-    capacity: "Up to 2 guests",
-    bedType: "Double bed",
-    size: "Size to be confirmed",
-    amenities: ["Air conditioning", "Free Wi-Fi", "Private bathroom", "Flat-screen TV"],
-    priceLabel: "Contact for Best Rate",
-    recommendedFor: ["Business travelers", "Short stays", "Couples"],
-    policies: ["Inquiry only", "Valid ID may be required", "Rates should be confirmed before arrival"]
+    id: "standard-hostel-room",
+    slug: "standard-hostel-room",
+    category: "standard",
+    title: "Standard Hostel Room",
+    subtitle: "Practical room option for peaceful hostel living",
+    description: "A comfortable hostel room option for students and guests who want a calm environment, essential facilities, and direct room availability support.",
+    image: "/images/ambassador-hostel/hostel-room-01.jpg",
+    gallery: ["/images/ambassador-hostel/hostel-room-01.jpg", "/images/ambassador-hostel/bathroom-01.jpg", "/images/ambassador-hostel/lounge-tv-area.jpg"],
+    capacity: "Capacity to be confirmed",
+    bedType: "Hostel room setup",
+    size: "Room size to be confirmed",
+    amenities: ["Comfortable room", "Clean bathroom access", "RO water support", "Hot water in winters"],
+    priceLabel: "Contact for Room Availability",
+    recommendedFor: ["Students", "Longer stays", "Guests seeking practical comfort"],
+    policies: ["Inquiry only", "Room availability can be confirmed before booking", "Facility availability can be confirmed before booking"]
   },
   {
-    id: "standard-triple",
-    slug: "standard-triple-room",
-    category: "triple",
-    title: "Standard Triple Room",
-    subtitle: "Extra sleeping space for small groups",
-    description:
-      "A comfortable option for three guests who need an affordable room close to transport, markets, and central Lahore.",
-    image: "/images/hotel/family-room-blue.jpg",
-    gallery: ["/images/hotel/family-room-blue.jpg", "/images/hotel/hallway-rooms.jpg"],
-    capacity: "Up to 3 guests",
-    bedType: "Triple sleeping setup",
-    size: "Size to be confirmed",
-    amenities: ["Air conditioning", "Free Wi-Fi", "Private bathroom", "Room service"],
-    priceLabel: "Contact for Best Rate",
-    recommendedFor: ["Small families", "Friends", "Railway station travelers"],
-    policies: ["Inquiry only", "Extra bedding subject to availability", "Parking should be confirmed"]
+    id: "shared-room",
+    slug: "shared-room",
+    category: "shared",
+    title: "Shared Room",
+    subtitle: "Hostel-style shared living arrangement",
+    description: "A shared room option for practical hostel living with room inquiry support, mess convenience, and access to common facilities where available.",
+    image: "/images/ambassador-hostel/shared-room-01.jpg",
+    gallery: ["/images/ambassador-hostel/shared-room-01.jpg", "/images/ambassador-hostel/dining-area.jpg", "/images/ambassador-hostel/bathroom-02.jpg"],
+    capacity: "Shared capacity to be confirmed",
+    bedType: "Shared bed setup",
+    size: "Room size to be confirmed",
+    amenities: ["Shared room setup", "Quality mess", "RO water support", "Lounge / sitting area"],
+    priceLabel: "Contact for Room Availability",
+    recommendedFor: ["Students", "Budget-conscious guests", "Longer hostel stays"],
+    policies: ["Inquiry only", "Shared arrangement should be confirmed", "Mess and facility availability can be confirmed before booking"]
   },
   {
-    id: "family-room",
-    slug: "family-room",
-    category: "family",
-    title: "Family Room",
-    subtitle: "Spacious option for family stays",
-    description:
-      "A family-friendly room suited to guests who prefer more space, attached bathroom convenience, and a central Lahore location.",
-    image: "/images/hotel/family-room-black-bed.jpg",
-    gallery: ["/images/hotel/family-room-black-bed.jpg", "/images/hotel/bathroom.jpg"],
-    capacity: "Family capacity to be confirmed",
-    bedType: "Family bed setup",
-    size: "Size to be confirmed",
-    amenities: ["Air conditioning", "Free Wi-Fi", "Private bathroom", "Family rooms"],
-    priceLabel: "Contact for Best Rate",
-    recommendedFor: ["Families", "Groups", "Longer stays"],
-    policies: ["Inquiry only", "Room layout should be confirmed", "Check-in from 12:00 PM"]
+    id: "comfortable-room",
+    slug: "comfortable-room",
+    category: "comfortable",
+    title: "Comfortable Room",
+    subtitle: "A calmer room option with essential comfort",
+    description: "A comfortable room option suited to guests who prefer a peaceful environment, clean spaces, and a practical hostel experience.",
+    image: "/images/ambassador-hostel/hostel-room-03.jpg",
+    gallery: ["/images/ambassador-hostel/hostel-room-03.jpg", "/images/ambassador-hostel/lounge-tv-area-02.jpg", "/images/ambassador-hostel/dining-lounge-area.jpg"],
+    capacity: "Capacity to be confirmed",
+    bedType: "Comfort room setup",
+    size: "Room size to be confirmed",
+    amenities: ["Comfortable room", "Peaceful environment", "Lounge access", "Hot water in winters"],
+    priceLabel: "Contact for Room Availability",
+    recommendedFor: ["Students", "Guests", "Peaceful longer stays"],
+    policies: ["Inquiry only", "Room preference should be confirmed", "Rates and availability are confirmed by the hostel team"]
   },
   {
-    id: "two-bedroom-unit",
-    slug: "2-bedroom-unit",
-    category: "multi",
-    title: "2-Bedroom Unit",
-    subtitle: "Separate space for families and groups",
-    description:
-      "A multi-bed option for guests who need a practical stay arrangement with convenient access to Data Darbar Bazar, Gunj Bakhsh Rd and nearby markets.",
-    image: "/images/hotel/room-amenities-tv.jpg",
-    gallery: ["/images/hotel/room-amenities-tv.jpg", "/images/hotel/hotel-corridor.jpg"],
-    capacity: "Group capacity to be confirmed",
-    bedType: "Two-bedroom setup",
-    size: "Size to be confirmed",
-    amenities: ["Air conditioning", "Free Wi-Fi", "Private bathroom", "Luggage assistance"],
-    priceLabel: "Contact for Best Rate",
-    recommendedFor: ["Families", "Group travelers", "Long stays"],
-    policies: ["Inquiry only", "Availability should be confirmed", "Rates vary by date and occupancy"]
-  },
-  {
-    id: "four-bedroom-unit",
-    slug: "4-bedroom-unit",
-    category: "multi",
-    title: "4-Bedroom Unit",
-    subtitle: "Large accommodation for group stays",
-    description:
-      "A larger inquiry-only option for groups needing multiple sleeping areas and central access in Lahore.",
-    image: "/images/hotel/family-room-blue.jpg",
-    gallery: ["/images/hotel/family-room-blue.jpg", "/images/hotel/reception-view.jpg"],
-    capacity: "Large group capacity to be confirmed",
-    bedType: "Four-bedroom setup",
-    size: "Size to be confirmed",
-    amenities: ["Air conditioning", "Free Wi-Fi", "Family rooms", "24/7 front desk"],
-    priceLabel: "Contact for Best Rate",
-    recommendedFor: ["Large families", "Groups", "Extended stays"],
-    policies: ["Inquiry only", "Advance confirmation recommended", "Parking subject to availability"]
+    id: "guest-room",
+    slug: "guest-room",
+    category: "guest",
+    title: "Guest Room",
+    subtitle: "Simple accommodation for guests and visitors",
+    description: "A guest-friendly room option for visitors who need practical accommodation, direct contact support, and essential hostel facilities.",
+    image: "/images/ambassador-hostel/guest-room-01.jpg",
+    gallery: ["/images/ambassador-hostel/guest-room-01.jpg", "/images/ambassador-hostel/courtyard-entrance.jpg", "/images/ambassador-hostel/ro-water-plant-poster.jpg"],
+    capacity: "Capacity to be confirmed",
+    bedType: "Guest room setup",
+    size: "Room size to be confirmed",
+    amenities: ["Guest-friendly room", "RO water support", "Quality mess", "Clean bathroom facilities"],
+    priceLabel: "Contact for Room Availability",
+    recommendedFor: ["Guests", "Visitors", "Short or extended stays"],
+    policies: ["Inquiry only", "Visit before booking can be discussed", "Facility availability can be confirmed before booking"]
   }
 ];

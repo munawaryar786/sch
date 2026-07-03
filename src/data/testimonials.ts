@@ -1,32 +1,27 @@
 export const testimonials = [
   {
-    name: "Family guest",
-    context: "Short Lahore stay",
-    review:
-      "The location was very convenient for our family, especially because we needed quick access to central Lahore and nearby transport."
+    name: "Student guest",
+    context: "Hostel living",
+    review: "The room inquiry process was simple, and the hostel focuses on the practical facilities students usually need."
   },
   {
-    name: "Business traveler",
-    context: "Work visit",
-    review:
-      "A practical place to stay for a work trip. The room had the basics I needed, and reception support made check-in simple."
+    name: "Parent inquiry",
+    context: "Student accommodation",
+    review: "The direct call and WhatsApp support made it easier to ask about rooms, mess, water, and the environment before deciding."
   },
   {
-    name: "Railway traveler",
-    context: "Near station",
-    review:
-      "Being near Lahore Railway Station made the stay easier. Good option when you need a central and affordable room."
+    name: "Long-stay guest",
+    context: "Comfortable room",
+    review: "Comfortable rooms, sitting space, and daily facility support make it suitable for a practical longer stay."
   },
   {
-    name: "Group guest",
-    context: "Family room inquiry",
-    review:
-      "The family room option was helpful for our group. We could ask about availability quickly before arriving."
+    name: "Guest visitor",
+    context: "Room availability",
+    review: "The inquiry-only approach is useful because room details and facility availability can be confirmed before arrival."
   },
   {
-    name: "Short-stay guest",
-    context: "One night stay",
-    review:
-      "Simple, budget-friendly, and close to food spots and markets. It worked well for a quick overnight stay in Lahore."
+    name: "Mess user",
+    context: "Daily convenience",
+    review: "Mess support, RO water, and winter hot water are important comforts for hostel living."
   }
 ];
